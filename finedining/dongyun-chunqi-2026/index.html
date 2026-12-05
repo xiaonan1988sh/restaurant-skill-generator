@@ -24,6 +24,7 @@ var _hmt = _hmt || [];
   .hero { background: #14261c; padding: 0; }
   .hero img { width: 100%; max-width: 720px; display: block; margin: 0 auto; }
   .hero .meta { padding: 10px 20px; text-align: center; font-size: 13px; color: #a8b2a4; letter-spacing: .12em; }
+  .hero .meta span { white-space: nowrap; }
   .wrap { max-width: 720px; margin: 0 auto; padding: 0 20px 48px; }
   .bg { background: #fffdf7; border: 1px solid #e3dcc9; border-radius: 10px; padding: 20px; margin-top: 20px; }
   .bg h2 { font-family: "Songti SC", "Noto Serif SC", serif; font-size: 20px; color: #14261c; margin-bottom: 12px; }
@@ -40,13 +41,16 @@ var _hmt = _hmt || [];
   .speaker p:first-of-type { text-indent: 2em; }
   .foot { text-align: center; font-size: 13px; color: #8a8f85; margin-top: 28px; letter-spacing: .1em; line-height: 2; }
   @media (max-width: 480px) {
+    .hero .meta { font-size: 12px; letter-spacing: .06em; padding: 10px 12px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; }
+    .tags span { flex: 1 1 calc(33.333% - 6px); margin: 0; padding: 3px 8px; text-align: center; }
   }
 </style>
 </head>
 <body>
 <header class="hero">
   <img src="images/cover.jpg" alt="冬蕴春启 · 美团正餐企业家委员会郑州行">
-  <div class="meta">闭门会发言纪要　｜　2026年12月4日　｜　河南郑州　｜　内部交流资料</div>
+  <div class="meta"><span>闭门会发言纪要</span> ｜ <span>2026年12月4日</span> ｜ <span>河南郑州</span> ｜ <span>内部交流资料</span></div>
 </header>
 
 <div class="wrap">
